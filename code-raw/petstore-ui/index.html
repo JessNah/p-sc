@@ -79,12 +79,14 @@
 html[data-theme="dark"] {
   --bg: rgb(2 1 8); --panel: #121212; --border: #232323; --input-border: #3a3a3a;
   --text: #f4f4f4; --text-2: #9aa3b2; --text-3: #c6ccd6; --muted: #6f7686; --count: #8891a1;
-  --neighbor-border: #232323; --node-label: #ffffff; --accent: #0f62fe;
+  --panel-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+--neighbor-border: #232323; --node-label: #ffffff; --accent: #0f62fe;
 }
 html[data-theme="light"] {
   --bg: #fafafa; --panel: #ffffff; --border: #d0d0d0; --input-border: #b6bcc4;
   --text: #161616; --text-2: #525252; --text-3: #393939; --muted: #6f6f6f; --count: #6f6f6f;
-  --neighbor-border: #c6c6c6; --node-label: #161616; --accent: #0f62fe;
+  --panel-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+--neighbor-border: #c6c6c6; --node-label: #161616; --accent: #0f62fe;
 }
 /* Graphify's own stylesheet (above) hardcodes its accent to #4E79A7 on these four selectors
    instead of a CSS var; same specificity, later in source, so this wins in both themes. */
@@ -101,7 +103,7 @@ body { font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe U
   height: calc(100% - 32px);
   border: 1px solid var(--border);
   border-radius: 16px;
-  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+  box-shadow: var(--panel-shadow);
   overflow: hidden;
 }
 #sidebar > * { overflow-y: auto; }
