@@ -726,7 +726,12 @@ body {
 .topbar {
   display: none !important;
 }
-
+/* Float the left-nav as a rounded, shadowed card over the full-bleed graph canvas, matching
+   the Code Graph tab's own panel (scripts/codegraph/retheme-graphify.mjs's #sidebar rule) —
+   same recipe, so the two embedded tabs read as one system. #graph/.main are untouched.
+   overflow stays auto (not hidden): .sidebar is its own scroll owner here (unlike Graphify's
+   #sidebar, which wraps separately-scrolling children), and a non-visible overflow value
+   still clips to border-radius, so corners stay rounded while it scrolls. */
 #sidebar, .sidebar {
   margin: 16px 0 16px 16px;
   height: calc(100% - 32px);
