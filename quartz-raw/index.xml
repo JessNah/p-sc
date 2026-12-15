@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Petstore Shared Context</title>
+      <link>https://127.0.0.1:8080</link>
+      <description>Last 10 notes on Petstore Shared Context</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Petstore Shared Context</title>
+    <link>https://127.0.0.1:8080/</link>
+    <guid>https://127.0.0.1:8080/</guid>
+    <description><![CDATA[ Product catalog and repository wikis for Petstore. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 02:44:02 GMT</pubDate>
+  </item><item>
+    <title>Petstore Product Catalog</title>
+    <link>https://127.0.0.1:8080/products/</link>
+    <guid>https://127.0.0.1:8080/products/</guid>
+    <description><![CDATA[ Documented products and components enrolled in the Petstore shared context. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 02:44:02 GMT</pubDate>
+  </item><item>
+    <title>Petstore</title>
+    <link>https://127.0.0.1:8080/products/petstore/</link>
+    <guid>https://127.0.0.1:8080/products/petstore/</guid>
+    <description><![CDATA[ Petstore is three real, interdependent repositories (petstore-ui, petstore-service, petstore-platform) used to demonstrate a shared-context system end to end: hand-written architecture and decisions, per-repo generated wikis, one searchable graph, an MCP server, a chat assistant, and an org directory. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 02:44:02 GMT</pubDate>
+  </item><item>
+    <title>Petstore Architecture Follow-up — 2026-12-05</title>
+    <link>https://127.0.0.1:8080/products/petstore/wiki/meetings/2026-12-05-petstore-architecture-followup</link>
+    <guid>https://127.0.0.1:8080/products/petstore/wiki/meetings/2026-12-05-petstore-architecture-followup</guid>
+    <description><![CDATA[ Petstore Architecture Follow-up — 5 December 2026 Distilled from a transcript dropped in raw/meetings/; the raw transcript was deleted after distillation. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 03:00:56 GMT</pubDate>
+  </item><item>
+    <title>Petstore Roadmap Sync — 2026-12-05</title>
+    <link>https://127.0.0.1:8080/products/petstore/wiki/meetings/2026-12-05-petstore-roadmap-sync</link>
+    <guid>https://127.0.0.1:8080/products/petstore/wiki/meetings/2026-12-05-petstore-roadmap-sync</guid>
+    <description><![CDATA[ Petstore Roadmap Sync — 5 December 2026 Distilled from a transcript dropped in raw/meetings/; the raw transcript was deleted after distillation (see docs/threat-model.md). ]]></description>
+    <pubDate>Sun, 13 Dec 2026 03:00:56 GMT</pubDate>
+  </item><item>
+    <title>Meeting minutes</title>
+    <link>https://127.0.0.1:8080/products/petstore/wiki/meetings/</link>
+    <guid>https://127.0.0.1:8080/products/petstore/wiki/meetings/</guid>
+    <description><![CDATA[ Committed minutes distilled from meeting transcripts. One file per meeting; the raw transcript is never committed. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 03:00:56 GMT</pubDate>
+  </item><item>
+    <title>Processes</title>
+    <link>https://127.0.0.1:8080/products/petstore/wiki/processes/</link>
+    <guid>https://127.0.0.1:8080/products/petstore/wiki/processes/</guid>
+    <description><![CDATA[ Review and triage rules for the Petstore shared context. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 03:00:56 GMT</pubDate>
+  </item><item>
+    <title>Review rules</title>
+    <link>https://127.0.0.1:8080/products/petstore/wiki/processes/review-rules</link>
+    <guid>https://127.0.0.1:8080/products/petstore/wiki/processes/review-rules</guid>
+    <description><![CDATA[ Review rules Approving a decision A decision page’s status moves from proposed to accepted only when someone listed in Team.md with “Approves context changes: yes” says so, one of two ways: In a pull request. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 03:00:56 GMT</pubDate>
+  </item><item>
+    <title>Triage rules</title>
+    <link>https://127.0.0.1:8080/products/petstore/wiki/processes/triage-rules</link>
+    <guid>https://127.0.0.1:8080/products/petstore/wiki/processes/triage-rules</guid>
+    <description><![CDATA[ Triage rules scripts/upkeep.mjs weekly writes a report of what it found. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 03:00:56 GMT</pubDate>
+  </item><item>
+    <title>Petstore (product)</title>
+    <link>https://127.0.0.1:8080/products/petstore/wiki/product/</link>
+    <guid>https://127.0.0.1:8080/products/petstore/wiki/product/</guid>
+    <description><![CDATA[ What Petstore is, for people who don't need the code: a demo pet-store product used to exercise the shared-context system. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 03:00:56 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
