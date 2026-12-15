@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Shared Context mark (Art.jsx BrandMark): a hub with two linked nodes and a star, in the
+       star chart's palette; follows the browser's light/dark setting. -->
+  <style>
+    .line { stroke: #56658a } .a { fill: #3e5ef5 } .b { fill: #22a6e6 } .c { fill: #8fa4ff } .star { fill: #2b3a8f }
+    @media (prefers-color-scheme: dark) {
+      .line { stroke: #8e9bbf } .a { fill: #6e86ff } .b { fill: #33b8f2 } .c { fill: #a9c8ff } .star { fill: #ffffff }
+    }
+  </style>
+  <path class="line" d="M5 8.5 L13 19 L26.5 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="b" cx="5" cy="8.5" r="3"/>
+  <circle class="c" cx="26.5" cy="24" r="3.3"/>
+  <circle class="a" cx="13" cy="19" r="6"/>
+  <path class="star" d="M24.5 2.8 C24.9576 6.856 25.644 7.5424 29.7 8 C25.644 8.4576 24.9576 9.144 24.5 13.2 C24.0424 9.144 23.356 8.4576 19.3 8 C23.356 7.5424 24.0424 6.856 24.5 2.8Z"/>
+</svg>
